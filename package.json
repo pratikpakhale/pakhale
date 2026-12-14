@@ -41,7 +41,7 @@
     "prepublishOnly": "bun run typecheck && bun run test && bun run build"
   },
   "devDependencies": {
-    "@clack/prompts": "^1.7.0",
+    "@clack/prompts": "^1.9.0",
     "@types/bun": "latest",
     "diff": "^9.0.0",
     "picocolors": "^1.1.1",
